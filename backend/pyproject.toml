@@ -1,0 +1,30 @@
+[project]
+name = "pointcloud-converter-backend"
+version = "1.0.0"
+description = "LAZ to web point cloud conversion API"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "sqlalchemy[asyncio]>=2.0.36",
+    "asyncpg>=0.30.0",
+    "psycopg2-binary>=2.9.10",
+    "alembic>=1.14.0",
+    "pydantic>=2.10.0",
+    "pydantic-settings>=2.6.0",
+    "celery[redis]>=5.4.0",
+    "redis>=5.2.0",
+    "python-multipart>=0.0.17",
+    "structlog>=24.4.0",
+    "slowapi>=0.1.9",
+    "httpx>=0.28.0",
+    "greenlet>=3.1.0",
+]
+
+[build-system]
+requires = ["setuptools>=75.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["app*"]
